@@ -1,8 +1,6 @@
 
 1. How do I read in a table from a web page?
-
-In R, you can use the `rvest` package, which has the `read_table()` function.
-
+   A: In R, you can use the `rvest` package, which has the `read_table()` function.
 2. How do I automate reading in tables from multiple web pages (or multiple files from disk) and combine them?
 
 You can use a looping structure (or an *apply function in R) to iterate through a set of values (like filenames) and process each item using a function that receives the values you supply as function parameters.
