@@ -13,12 +13,14 @@
 7. How do I write portable code that won't break if someone else tries to run it?
 8. How do I create a Markdown file from a regular script? (Or the other way around.)
 9. How do I avoid copying and pasting code if I want to repeat something with slight variations?
+   - You can create a function and pass in the items you might want to vary. A function is simply a way to run a segment of code, while still being able to specify the different variables you may have.
 10. How do I combine the results of outputs from functions like summary (of lm, glm, etc.) run multiple times into a single data set?
 11. Coding is hard/scary/time-consuming/tedious. How do I become more confident/proficient?
 12. I am about to graduate. What language/skill/technology should I learn to help me get a good job?
 13. What do all of those "apply" functions do and how do I use them?
    - "apply" functions are used to apply functions to multiple values at a time. The difference between the functions is in what form they return the data: `lapply()` returns a list, `sapply()` returns a vector, and `mapply()` returns a matrix.
 14. What is a "tidy" dataset and how do I create one?
+   - A "tidy" dataset is a dataset that follows the rules of the "Tidyverse". The Tidyverse is a set of standards and packages created to help make data analysis clear and concise. You can learn more about Tidyverse on their website [tidyverse.org](https://www.tidyverse.org/)
 15. Why won't this code I got from someone else run on my computer?
 16. What is a "list" and how do I convert it to a data frame?
    - A list is an object that can store objects of different types. For instance, a list can store numbers, data frames, characters, plots, and even other lists. 
