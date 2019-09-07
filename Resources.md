@@ -21,5 +21,4 @@
 * [Statistics and R for the Life Sciences](https://www.edx.org/course/statistics-r-life-sciences-harvardx-ph525-1x)
     - By Rafael Irizarry and Michael Love - edX - **free with registration**
     - Part of an entire 8-course series
-* [Introduction to R (DataCamp)](https://www.datacamp.com/courses/free-introduction-to-r)
-* [Learn R (Codecademy)](https://www.codecademy.com/learn/learn-r)
+* [Introduction to R (DataCamp)](https://www.datacamp.com/courses/free-introduction-to-r) - **free with registration**
