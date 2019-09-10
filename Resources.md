@@ -10,7 +10,6 @@
 * [Introduction to Data Science with R](https://www.youtube.com/watch?v=EiKxy5IecUw&list=PLycnP7USbo1XGmTeFAAzr79e8V7zr7Ccx)
     - By Roger Peng - YouTube - **free**
     - See: [his books](https://leanpub.com/u/rdpeng)
-    - See also: The non-free [Coursera Data Science Specialization](https://www.coursera.org/specializations/jhu-data-science)
 * [Up and Running with R](http://www.lynda.com/R-tutorials/Up-Running-R/120612-2.html) (2-1/2 hours)
     - By Barton Poulson - Lynda.com - **free with SPL library card**
     - Login [through SPL](https://ezproxy.spl.org/login?url=http://lynda.com/portal/sip?org=spl.org)
