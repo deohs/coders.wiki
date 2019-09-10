@@ -32,3 +32,27 @@
 ## University of Washington (UW) Courses
 
 * [CS&SS 508 Introduction to R for Social Scientists (1 credit)](https://www.washington.edu/students/crscat/cs%26ss.html#cs&ss508)
+
+## R eBooks at UW Library
+
+These are available at no cost to [UW](https://www.lib.washington.edu/) students, 
+staff, or faculty. The links we have provided (for the title text) are to the 
+UW-licenced copy. There are many more R books available through the UW, but these
+are some of our favorites.
+
+- [Beginning Data Science with R](http://alliance-primo.hosted.exlibrisgroup.com/UW:all:CP71215329450001451)
+    - by Manas A. Pathak
+- [R for Stata Users](http://alliance-primo.hosted.exlibrisgroup.com/UW:all:CP71161669170001451)
+    - by Robert A. Muenchen and Joseph Hilbe
+- [R in a Nutshell](http://alliance-primo.hosted.exlibrisgroup.com/UW:all:CP71155074480001451) First Edition and [R in a Nutshell](http://alliance-primo.hosted.exlibrisgroup.com/UW:all:CP71189583280001451) Second Edition
+    - by Joseph Adler and M. Eng
+- [R by example](http://alliance-primo.hosted.exlibrisgroup.com/UW:all:CP71109296790001451)
+    - by Jim Albert and Maria L. Rizzo
+- [The Art of R Programming: A Tour of Statistical Software Design](http://alliance-primo.hosted.exlibrisgroup.com/UW:all:CP71185032870001451) 
+    - by Norman Matloff
+- [Data Science in R](http://alliance-primo.hosted.exlibrisgroup.com/UW:all:CP71284212860001451)
+    - by Deborah Nolan
+- [R for Everyone: Advanced Analytics and Graphics](http://alliance-primo.hosted.exlibrisgroup.com/UW:all:CP71199722170001451)
+    - by Jared P. Lander
+- [R in Action: Data Analysis and Graphics with R](http://alliance-primo.hosted.exlibrisgroup.com/UW:all:CP71290771030001451) 
+    - by Robert Kabacoff
