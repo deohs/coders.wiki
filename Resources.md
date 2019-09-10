@@ -22,3 +22,14 @@
     - By Rafael Irizarry and Michael Love - edX - **free with registration**
     - Part of an entire 8-course series
 * [Introduction to R (DataCamp)](https://www.datacamp.com/courses/free-introduction-to-r) - **free with registration**
+* [Coursera Data Science Specialization (JHU)](https://www.coursera.org/specializations/jhu-data-science) - **free to audit with registration**
+* [Software Carpentry Lessons](https://software-carpentry.org/lessons/)
+  - [Programming with R (Inflammation)](http://swcarpentry.github.io/r-novice-inflammation/)
+  - [Reproducibility with R (Gapminder)](http://swcarpentry.github.io/r-novice-gapminder/)
+* [Data Carpentry Lessons](https://datacarpentry.org/lessons/)
+  - [R Data Analysis and Visualization (Ecology)](https://datacarpentry.org/R-ecology-lesson/index.html)
+
+
+## University of Washington (UW) Courses
+
+* [CS&SS 508 Introduction to R for Social Scientists (1 credit)](https://www.washington.edu/students/crscat/cs%26ss.html#cs&ss508)
