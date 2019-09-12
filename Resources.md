@@ -4,6 +4,8 @@
 
 * [Introduction to R (Rice & Thornton, UW Biostat)](http://faculty.washington.edu/kenrice/rintro/)
 * [Swirl (interactive tutorial from within the R console)](https://swirlstats.com/)
+* [Brian High's Computing Bootcamp Wiki (scroll to the bottom)] (https://portal.deohs.washington.edu/node/1483)
+* [Brian High's BIOST 578/ENVH 590 Course) (https://github.com/raphg/Biostat-578/blob/master/Introduction_to_R.Rmd#rstudio)
 
 ## Free Online R Courses
 
