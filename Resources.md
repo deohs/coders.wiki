@@ -4,8 +4,10 @@
 
 * [Introduction to R (Rice & Thornton, UW Biostat)](http://faculty.washington.edu/kenrice/rintro/)
 * [Swirl (interactive tutorial from within the R console)](https://swirlstats.com/)
-* [Brian High's [Computing Bootcamp Wiki](https://portal.deohs.washington.edu/node/1483) (scroll to the bottom)
-* [Brian High's [BIOST 578/ENVH 590 Course](https://github.com/raphg/Biostat-578/blob/master/Introduction_to_R.Rmd#rstudio)
+* Brian High's [Computing Bootcamp Wiki](https://portal.deohs.washington.edu/node/1483) (scroll to the bottom)
+* Brian High's [BIOST 578/ENVH 590 Course](https://github.com/raphg/Biostat-578/blob/master/Introduction_to_R.Rmd#rstudio)
+* [Getting Start with R (York University](http://scs.math.yorku.ca/index.php/R:_Getting_started_with_R)
+* [[Getting Started with R (Cross Validated / Stack Exchange)](https://stats.stackexchange.com/questions/138/free-resources-for-learning-r)
 
 ## Free Online R Courses
 
