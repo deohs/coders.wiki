@@ -33,9 +33,11 @@
   - [R Data Analysis and Visualization (Ecology)](https://datacarpentry.org/R-ecology-lesson/index.html)
 
 
-## University of Washington (UW) Courses
+## University of Washington (UW) Courses & Resources
 
 * [CS&SS 508 Introduction to R for Social Scientists (1 credit)](https://www.washington.edu/students/crscat/cs%26ss.html#cs&ss508)
+* [E-Science Institute Drop-in hours](https://escience.washington.edu/office-hours/)
+* [UW Center for Social Science Computation & Research Consulting](http://depts.washington.edu/csscr/consulting/)
 
 ## R eBooks at UW Library
 
